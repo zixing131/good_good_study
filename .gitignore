@@ -3,3 +3,4 @@ Debug
 obj
 *.pdb
 *.exe
+.DS_Store
